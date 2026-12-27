@@ -1,0 +1,5 @@
+instance,n,original_len,improved_mean,length_reduction_pct,original_time_s,improved_mean_time_s,speedup_x,original_gap_pct,improved_gap_pct
+rand25,25,955.41,955.41,0.0,7.65,0.84,9.13,0.0,-0.0
+rand50,50,1223.93,1180.0,3.59,31.18,1.5,20.73,3.72,0.0
+berlin52,52,8618.0,7542.0,12.49,32.73,1.48,22.1,14.27,0.0
+rand100,100,1658.16,1546.67,6.72,379.06,2.68,141.42,7.89,0.63

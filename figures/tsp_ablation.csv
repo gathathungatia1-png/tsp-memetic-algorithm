@@ -1,0 +1,6 @@
+variant,mean_tour_length,mean_time_s,gap_to_optimum_pct
+"GA (OX + tournament), no mutation, no 2-opt",9914.0,1.7989805666729808,31.450543622381332
++ mutation,10949.666666666666,1.9132001999920856,45.18253336869088
+"+ 2-opt, no mutation (30 gens)",7542.0,0.4827106333298919,0.0
+"+ mutation + 2-opt (memetic, 30 gens)",7542.0,0.560212800007624,0.0
+"full improved (NN seeding, double-bridge, early stop, Or-opt)",7542.0,1.211597033330084,0.0
